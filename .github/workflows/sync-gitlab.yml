@@ -4,28 +4,47 @@ on:
   push:
     branches:
       - master
+    paths:
+      - "c/a/b/**"
+      - ".github/workflows/sync-gitlab.yml"
   workflow_dispatch:
 
 jobs:
   sync-gitlab:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout full history
+      - name: Checkout GitHub repo
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Push master to GitLab
+      - name: Sync c/a/b to GitLab main branch
         env:
           GITLAB_REPO_URL: ${{ secrets.GITLAB_REPO_URL }}
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
           GITLAB_USERNAME: ${{ secrets.GITLAB_USERNAME }}
+          GITLAB_BRANCH: ${{ vars.GITLAB_BRANCH || 'main' }}
         run: |
           if [ -z "$GITLAB_REPO_URL" ] || [ -z "$GITLAB_TOKEN" ]; then
-            echo "::notice::Skipping GitLab sync: set GITLAB_REPO_URL (e.g. gitlab.com/user/repo.git) and GITLAB_TOKEN in GitHub Secrets to enable automatic GitLab mirroring."
+            echo "::notice::Skipping GitLab sync: set GITLAB_REPO_URL and GITLAB_TOKEN in GitHub Secrets."
             exit 0
           fi
+
           USER_PART="${GITLAB_USERNAME:-oauth2}"
           CLEAN_URL="${GITLAB_REPO_URL#https://}"
           CLEAN_URL="${CLEAN_URL#http://}"
-          git push "https://${USER_PART}:${GITLAB_TOKEN}@${CLEAN_URL}" HEAD:refs/heads/master --force
+          REMOTE_URL="https://${USER_PART}:${GITLAB_TOKEN}@${CLEAN_URL}"
+
+          git clone --depth 1 --branch "${GITLAB_BRANCH}" "${REMOTE_URL}" /tmp/gitlab-repo
+          mkdir -p /tmp/gitlab-repo/c/a/b
+          rsync -av --delete c/a/b/ /tmp/gitlab-repo/c/a/b/
+
+          cd /tmp/gitlab-repo
+          if [ -z "$(git status --porcelain c/a/b)" ]; then
+            echo "GitLab c/a/b is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add c/a/b/
+          git commit -m "chore: sync c/a/b device bezels from GitHub"
+          git push origin "${GITLAB_BRANCH}"
