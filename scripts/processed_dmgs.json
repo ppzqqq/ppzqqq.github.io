@@ -1,0 +1,72 @@
+{
+  "Bezel-Apple-Watch-Series-11-2025.dmg": {
+    "devices": [
+      "Watch S11 46mm",
+      "Watch S11 42mm"
+    ],
+    "size": 357953080
+  },
+  "Bezel-Apple-Watch-Ultra-4-2026.dmg": {
+    "devices": [
+      "Watch Ultra 4"
+    ],
+    "size": 41521861
+  },
+  "Bezel-iPad-(A16).dmg": {
+    "devices": [
+      "iPad A16"
+    ],
+    "size": 10679583
+  },
+  "Bezel-iPad-Air-(M4).dmg": {
+    "devices": [
+      "iPad Air 13 M4",
+      "iPad Air 11 M4"
+    ],
+    "size": 12423692
+  },
+  "Bezel-iPad-Pro-(M5).dmg": {
+    "devices": [
+      "iPad Pro 13 M5",
+      "iPad Pro 11 M5"
+    ],
+    "size": 6787021
+  },
+  "Bezel-iPad-mini-(A20-Pro).dmg": {
+    "devices": [
+      "iPad mini A20"
+    ],
+    "size": 5209169
+  },
+  "Bezel-iPhone-16.dmg": {
+    "devices": [
+      "iPhone 16 Pro Max",
+      "iPhone 16 Pro",
+      "iPhone 16 Plus",
+      "iPhone 16"
+    ],
+    "size": 272784853
+  },
+  "Bezel-iPhone-17.dmg": {
+    "devices": [
+      "iPhone 17 Pro Max",
+      "iPhone 17 Pro",
+      "iPhone Air",
+      "iPhone 17"
+    ],
+    "size": 265205982
+  },
+  "Bezel-iPhone-18.dmg": {
+    "devices": [
+      "iPhone 18 Pro Max",
+      "iPhone 18 Pro"
+    ],
+    "size": 144149642
+  },
+  "Bezel-iPhone-Duo.dmg": {
+    "devices": [
+      "iPhone Duo"
+    ],
+    "size": 452785429
+  }
+}

@@ -1,0 +1,31 @@
+name: Sync to GitLab Pages
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+jobs:
+  sync-gitlab:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push master to GitLab
+        env:
+          GITLAB_REPO_URL: ${{ secrets.GITLAB_REPO_URL }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          GITLAB_USERNAME: ${{ secrets.GITLAB_USERNAME }}
+        run: |
+          if [ -z "$GITLAB_REPO_URL" ] || [ -z "$GITLAB_TOKEN" ]; then
+            echo "::notice::Skipping GitLab sync: set GITLAB_REPO_URL (e.g. gitlab.com/user/repo.git) and GITLAB_TOKEN in GitHub Secrets to enable automatic GitLab mirroring."
+            exit 0
+          fi
+          USER_PART="${GITLAB_USERNAME:-oauth2}"
+          CLEAN_URL="${GITLAB_REPO_URL#https://}"
+          CLEAN_URL="${CLEAN_URL#http://}"
+          git push "https://${USER_PART}:${GITLAB_TOKEN}@${CLEAN_URL}" HEAD:refs/heads/master --force

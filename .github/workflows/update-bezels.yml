@@ -1,0 +1,87 @@
+name: Update Apple Device Bezels
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Force rebuild existing devices from Apple DMGs"
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    # Check Apple Design Resources on the 1st and 15th of every month (03:00 UTC / 11:00 CST)
+    - cron: "0 3 1,15 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-bezels:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install --upgrade pillow numpy
+
+      - name: Check BEZEL_ZIP_PASSWORD secret
+        env:
+          BEZEL_ZIP_PASSWORD: ${{ secrets.BEZEL_ZIP_PASSWORD }}
+        run: |
+          if [ -z "$BEZEL_ZIP_PASSWORD" ]; then
+            echo "::error::Please configure repository secret BEZEL_ZIP_PASSWORD in Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+
+      - name: Download and package missing Apple bezels
+        env:
+          BEZEL_ZIP_PASSWORD: ${{ secrets.BEZEL_ZIP_PASSWORD }}
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ inputs.force }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
+          python3 scripts/update_bezels.py \
+            --repo-dir . \
+            --preview-dir /tmp/bezel_previews \
+            --summary-md /tmp/bezel_summary.md \
+            $FORCE_FLAG
+
+      - name: Check for generated changes
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain c/a/b scripts/processed_dmgs.json)" ]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload preview renders artifact
+        if: steps.changes.outputs.has_changes == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: bezel-previews
+          path: /tmp/bezel_previews
+          retention-days: 14
+
+      - name: Create Pull Request
+        if: steps.changes.outputs.has_changes == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/update-device-bezels
+          delete-branch: true
+          title: "chore: update Apple device bezels"
+          commit-message: "chore: add newly released Apple device bezels"
+          body-path: /tmp/bezel_summary.md
+          add-paths: |
+            c/a/b/
+            scripts/processed_dmgs.json
