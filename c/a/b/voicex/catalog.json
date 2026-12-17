@@ -1,0 +1,174 @@
+[
+  {
+    "id": "GentleFemale",
+    "names": {
+      "en": "Girl next door",
+      "ja": "親しみやすい女声",
+      "ko": "친근한 여성 음성",
+      "zh-Hans": "邻家女生",
+      "zh-Hant": "鄰家女生"
+    },
+    "category": "female",
+    "version": 1,
+    "model": "vx-girl-next-door-v1.onnx",
+    "preview": "vx-girl-next-door-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 215,
+    "semitones": 3,
+    "size": 55665310,
+    "sha256": "9a864ea4df5ad532aebf82686cafb5375aa88c9f23e6519dd5ba83d7181bc799"
+  },
+  {
+    "id": "WarmFemale",
+    "names": {
+      "en": "Poised female voice",
+      "ja": "知的な女声",
+      "ko": "지적인 여성 음성",
+      "zh-Hans": "知性女声",
+      "zh-Hant": "知性女聲"
+    },
+    "category": "female",
+    "version": 1,
+    "model": "vx-poised-female-v1.onnx",
+    "preview": "vx-poised-female-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 200,
+    "semitones": 2,
+    "size": 55665310,
+    "sha256": "3472f582e983ff3e73536db0fea23100059a9d1418b5712ce780de32e4ffd250"
+  },
+  {
+    "id": "ComicGrandpa",
+    "names": {
+      "en": "Playful grandpa",
+      "ja": "おちゃめなおじいちゃん",
+      "ko": "익살꾼 할아버지",
+      "zh-Hans": "逗趣爷爷",
+      "zh-Hant": "逗趣爺爺"
+    },
+    "category": "male",
+    "version": 1,
+    "model": "vx-playful-grandpa-v1.onnx",
+    "preview": "vx-playful-grandpa-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 130,
+    "semitones": -8,
+    "size": 55665310,
+    "sha256": "5315426af9b9cb5ab89adb37661d6d542349570fe8637795a39e35272eac0e58"
+  },
+  {
+    "id": "CartoonKid",
+    "names": {
+      "en": "Cartoon cutie",
+      "ja": "アニメのちびっ子",
+      "ko": "깜찍한 만화 꼬마",
+      "zh-Hans": "卡通萌娃",
+      "zh-Hant": "卡通萌娃"
+    },
+    "category": "character",
+    "version": 1,
+    "model": "vx-cartoon-kid-v1.onnx",
+    "preview": "vx-cartoon-kid-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 310,
+    "semitones": 5,
+    "size": 55665310,
+    "sha256": "0e7d7e3392950243a7a0ac633935c2daadb7b14160960a45fca226d0e377adb8"
+  },
+  {
+    "id": "DeepMonster",
+    "names": {
+      "en": "Abyssal beast",
+      "ja": "深淵の魔獣",
+      "ko": "심연의 괴수",
+      "zh-Hans": "深渊巨兽",
+      "zh-Hant": "深淵巨獸"
+    },
+    "category": "character",
+    "version": 1,
+    "model": "vx-abyss-beast-v1.onnx",
+    "preview": "vx-abyss-beast-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 96,
+    "semitones": -14,
+    "size": 55665310,
+    "sha256": "af0aead0fc41f09122775c36cfd848ced1105b62b05302b2773936336c3293bf"
+  },
+  {
+    "id": "maobailing",
+    "names": {
+      "en": "Lively female voice",
+      "ja": "弾むような女声",
+      "ko": "생기 넘치는 여성 음성",
+      "zh-Hans": "灵动女声",
+      "zh-Hant": "靈動女聲"
+    },
+    "category": "female",
+    "version": 1,
+    "model": "vx-lively-female-v1.onnx",
+    "preview": "vx-lively-female-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 218,
+    "semitones": 0,
+    "size": 55665310,
+    "sha256": "d9087c9a6e47eeb8f066d87f2fbc2d750022a608d044dc1566d483a5617ecc80"
+  },
+  {
+    "id": "温厚男声",
+    "names": {
+      "en": "Mellow male voice",
+      "ja": "柔らかな男声",
+      "ko": "부드러운 남성 음성",
+      "zh-Hans": "温润男声",
+      "zh-Hant": "溫潤男聲"
+    },
+    "category": "male",
+    "version": 1,
+    "model": "vx-mellow-male-v1.onnx",
+    "preview": "vx-mellow-male-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 120,
+    "semitones": 0,
+    "size": 55665310,
+    "sha256": "096b82a89849897c1b72af58d29662cb01cda82d2c104976879e908c96678443"
+  },
+  {
+    "id": "清爽青年",
+    "names": {
+      "en": "Clear male voice",
+      "ja": "澄んだ男声",
+      "ko": "맑은 남성 음성",
+      "zh-Hans": "清朗男声",
+      "zh-Hant": "清朗男聲"
+    },
+    "category": "male",
+    "version": 1,
+    "model": "vx-clear-male-v1.onnx",
+    "preview": "vx-clear-male-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 142,
+    "semitones": 0,
+    "size": 55665310,
+    "sha256": "047e360f319fbf606315dffdafedf5629735a0da978368309bb984092bfd0384"
+  },
+  {
+    "id": "阳光少年",
+    "names": {
+      "en": "Energetic boy",
+      "ja": "元気な少年",
+      "ko": "활기찬 소년",
+      "zh-Hans": "活力少年",
+      "zh-Hant": "活力少年"
+    },
+    "category": "male",
+    "version": 1,
+    "model": "vx-energetic-boy-v1.onnx",
+    "preview": "vx-energetic-boy-v1.m4a",
+    "sampleRate": 40000,
+    "targetHz": 161,
+    "semitones": 0,
+    "gain": 0.93,
+    "size": 55665310,
+    "sha256": "4e73bbf80ed3bba8970777116003f2bee64506ba33b3fe530a39991932713e03"
+  }
+]
