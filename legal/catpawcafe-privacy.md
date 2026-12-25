@@ -1,7 +1,5 @@
 # Cat Paw Café · Privacy Policy
 
-English · [日本語](catpawcafe-privacy-ja.md) · [简体中文](catpawcafe-privacy-zh-Hans.md)
-
 Updated December 25, 2026 · Qiuyu Liang · iPhone · `com.tidynook.catcafe`
 
 **You can play offline without an account.** The developer does not collect personal data through gameplay, sell or share gameplay data, or track you across apps or websites. These practices apply to all players.
