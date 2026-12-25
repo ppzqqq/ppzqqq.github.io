@@ -14,6 +14,6 @@ iPhone · iOS 17 或更高版本 · 支持简体中文、英语和日语
 
 ---
 
-[技术支持](catpawcafe-support-zh-Hans.md) · [隐私政策（英文）](catpawcafe-privacy.md)
+[技术支持（英文）](catpawcafe-support.md) · [隐私政策（英文）](catpawcafe-privacy.md)
 
 © 2026 Qiuyu Liang
