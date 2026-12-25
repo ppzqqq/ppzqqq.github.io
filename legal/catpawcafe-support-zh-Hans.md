@@ -24,6 +24,6 @@ iPhone · iOS 17 或更高版本 · Qiuyu Liang
 
 ---
 
-[游戏介绍](catpawcafe-zh-Hans.md) · [隐私政策](catpawcafe-privacy-zh-Hans.md)
+[游戏介绍](catpawcafe-zh-Hans.md) · [隐私政策（英文）](catpawcafe-privacy.md)
 
 © 2026 Qiuyu Liang
