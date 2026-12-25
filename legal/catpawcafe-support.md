@@ -1,7 +1,5 @@
 # Cat Paw Café · Support
 
-English · [日本語](catpawcafe-support-ja.md) · [简体中文](catpawcafe-support-zh-Hans.md)
-
 iPhone · iOS 17 or later · Qiuyu Liang
 
 **Email [iosfeedback@qq.com](mailto:iosfeedback@qq.com)** for help. Include the level and table, iPhone model, iOS version and what happened. Hide personal details in screenshots. Never send passwords or verification codes.
