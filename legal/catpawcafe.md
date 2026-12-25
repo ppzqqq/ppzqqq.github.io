@@ -15,5 +15,3 @@ iOS 17 or later · English, Japanese and Simplified Chinese
 ---
 
 [Support](catpawcafe-support.md) · [Privacy Policy](catpawcafe-privacy.md)
-
-© 2026 Qiuyu Liang
