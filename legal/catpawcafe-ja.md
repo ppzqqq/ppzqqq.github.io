@@ -14,6 +14,6 @@ iPhone · iOS 17 以降 · 日本語、英語、中国語（簡体字）
 
 ---
 
-[サポート](catpawcafe-support-ja.md) · [プライバシーポリシー](catpawcafe-privacy-ja.md)
+[サポート](catpawcafe-support-ja.md) · [プライバシーポリシー（英語）](catpawcafe-privacy.md)
 
 © 2026 Qiuyu Liang
