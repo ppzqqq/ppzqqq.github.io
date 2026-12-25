@@ -1,6 +1,6 @@
 # NineBeacons Sudoku Support & Privacy Policy
 
-Updated December 25, 2026 · Qiuyu Liang
+Updated December 25, 2026
 
 ## Technical support
 
