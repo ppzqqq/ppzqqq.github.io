@@ -1,6 +1,6 @@
 # Cat Paw Café · Support
 
-iPhone · iOS 17 or later · Qiuyu Liang
+iPhone · iOS 17 or later
 
 **Email [iosfeedback@qq.com](mailto:iosfeedback@qq.com)** for help. Include the level and table, iPhone model, iOS version and what happened. Hide personal details in screenshots. Never send passwords or verification codes.
 
@@ -23,5 +23,3 @@ Tap the gear and select the globe menu. Changing languages keeps completed level
 ---
 
 [Game](catpawcafe.md) · [Privacy Policy](catpawcafe-privacy.md)
-
-© 2026 Qiuyu Liang
