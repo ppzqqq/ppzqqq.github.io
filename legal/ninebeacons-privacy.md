@@ -1,37 +1,15 @@
-# 灯湾数独 · 隐私政策
+# NineBeacons Sudoku Privacy Policy
 
-**更新于 2026 年 12 月 25 日** · [技术支持](ninebeacons-support.md)
+Updated December 25, 2026 · Qiuyu Liang
 
-本政策适用于 Qiuyu Liang 开发的「灯湾数独」iPhone 版（NineBeacons，`com.ninebeacons.sudoku`）。
+NineBeacons works offline without an account. We do not collect, share, or sell personal data through the game. The app has no ads, analytics, or tracking.
 
-**你可以离线游玩，无需注册。** 开发者不会通过游戏收集、上传、出售或共享你的个人数据，也不会跟踪你在其他 App 或网站上的活动。
+## Your choices
 
-## 本机保存的内容
+Your progress, notes, and settings stay on your device and may be included in your device backups. To erase local game data, choose **Delete App** in iPhone Storage. Offloading keeps your data.
 
-- 游戏在设备的应用目录中保存当前棋盘、笔记、撤销记录、关卡进度、通关用时、提示次数和偏好设置，用于续玩、统计和恢复进度。
-- 每日航线根据本机日期和时区选择题目。题库和解题提示均在设备上运行。
-- 游戏没有账号或云同步服务。如果启用了系统备份，应用数据可能随设备备份保存。你可以通过 Apple 的系统设置管理这些备份。
+## Contact
 
-## 权限和第三方服务
+For privacy questions or to request deletion of a support email, contact [iosfeedback@qq.com](mailto:iosfeedback@qq.com). We use your email address and message only to respond and troubleshoot, then delete them when no longer needed unless retention is required by law.
 
-游戏没有广告、第三方分析或跟踪服务，不需要相机、麦克风、位置、照片或通讯录权限。游戏没有社交、聊天或公开分享功能，对所有年龄的玩家采用相同的数据处理方式。
-
-## 管理与删除
-
-你可以在游戏的「设置」中更改偏好，在「航海日志」和「航行统计」中查看记录。
-
-如需清除本机全部游戏数据，请在 iPhone 上打开「设置」→「通用」→「iPhone 储存空间」→「灯湾数独」，选择「删除 App」。
-
-**删除 App 会移除本机存档，开发者无法恢复。** 选择「卸载 App」会保留文稿与数据。
-
-## 访问网页与发送反馈
-
-当你主动打开隐私政策或技术支持网页时，浏览器会连接网页托管服务。游戏不会在链接中附带存档或设备标识。GitHub 托管页面的访问数据由 GitHub 按其[隐私声明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)处理。
-
-主动发送反馈邮件时，开发者会收到你的邮箱和你自愿提供的内容，仅用于回复和排查问题。处理完成后会在不再需要时删除，法律要求保留的情况除外。你可以通过下方邮箱申请查阅、更正或删除反馈信息。
-
-## 政策更新与联系
-
-如数据处理方式发生变化，我们会更新本页和日期。如有隐私问题，请联系 [iosfeedback@qq.com](mailto:iosfeedback@qq.com)。
-
-© 2026 Qiuyu Liang
+[GitHub’s privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) applies when you visit these pages.
