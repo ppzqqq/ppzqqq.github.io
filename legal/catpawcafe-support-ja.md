@@ -24,6 +24,6 @@ iPhone の消音モードを解除し、メディアの音量と出力先を確�
 
 ---
 
-[ゲーム紹介](catpawcafe-ja.md) · [プライバシーポリシー](catpawcafe-privacy-ja.md)
+[ゲーム紹介](catpawcafe-ja.md) · [プライバシーポリシー（英語）](catpawcafe-privacy.md)
 
 © 2026 Qiuyu Liang
