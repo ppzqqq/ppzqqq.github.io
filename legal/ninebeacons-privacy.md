@@ -1,6 +1,8 @@
-# NineBeacons Sudoku Support & Privacy Policy
+---
+layout: ninebeacons
+---
 
-Updated December 25, 2026
+Updated December 27, 2026
 
 ## Technical support
 

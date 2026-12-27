@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>NineBeacons Sudoku • Support &amp; Privacy</title>
+<style>
+:root{--bg:#f8f6f0;--ink:#102e43;--text:#334f5a;--link:#006964;--line:#ced9d4;--light:#ffdb8f}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1e2c;--ink:#fff3dc;--text:#c2d7de;--link:#78e1cf;--line:#315162}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.05rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+main,header div{max-width:44rem;margin:auto;padding:0 1.35rem}
+header{background:linear-gradient(135deg,#0b253f,#0e5058);color:white}
+header div{padding-block:2.1rem 1.2rem}
+.brand{display:flex;align-items:center;gap:.75rem;color:var(--light);font-weight:650;letter-spacing:.05em}
+svg{flex:none}
+h1,h2{font-family:Georgia,serif;line-height:1.14;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,6vw,3.25rem);margin:1.3rem 0 .85rem;color:#fff7e6}
+nav{display:flex;gap:0 1.35rem;flex-wrap:wrap}
+a{color:var(--link);font-weight:600;text-underline-offset:4px}
+nav a{color:#dbf7ef;padding:.6rem 0;font-size:.97rem}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+main{padding-bottom:3rem}
+h2{color:var(--ink);font-size:1.65rem;border-top:1px solid var(--line);margin:1.6rem 0 .65rem;padding-top:1.55rem;scroll-margin-top:.5rem}
+main>p:first-child{font-size:.9rem;margin-top:1.1rem}
+main>h2:first-of-type{border:0;padding-top:0}
+p{margin:.6rem 0 1rem}
+#technical-support+p a{display:inline-block}
+</style>
+</head>
+<body>
+<header><div>
+<span class="brand"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" aria-hidden="true">
+<circle cx="24" cy="17" r="16" fill="#ffcf73" opacity=".12"/>
+<path d="m17 15-13 3m27-3 13 3M24 3v4" stroke="#ffd788" stroke-linecap="round" stroke-width="2"/>
+<path fill="#ffda92" d="M15 12 24 6l9 6zm4 2h10v6H19z"/>
+<path fill="#fff5d9" d="M16 21h16v2h-2l2 13H16l2-13h-2z"/>
+<path fill="#164454" d="M22 30a2 2 0 0 1 4 0v6h-4z"/>
+<path d="M3 38q5-3 10 0t10 0 10 0 11 0M11 44q4-2 8 0t9 0 9 0" stroke="#83dace" stroke-width="2" stroke-linecap="round"/>
+</svg>NineBeacons Sudoku</span>
+<h1>Support &amp; Privacy</h1>
+<nav aria-label="On this page"><a href="#technical-support">Support</a><a href="#privacy-policy">Privacy policy</a><a href="#your-choices">Your choices</a></nav>
+</div></header>
+<main>{{ content }}</main>
+</body>
+</html>
