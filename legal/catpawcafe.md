@@ -8,7 +8,7 @@ The last strawberry is under a rolling pin, and the next order is almost ready. 
 
 - Explore 130 levels and 15 settings, from the bakery counter to a flower shop and a suitcase.
 - Discover 162 kinds of items. Pinch to zoom on crowded tables and tap the lightbulb for a hint.
-- Play offline with no timer, ads or in-app purchases.
+- Play offline at your own pace, with no timer.
 
 iOS 17 or later · English, Japanese and Simplified Chinese
 
