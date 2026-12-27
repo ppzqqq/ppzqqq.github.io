@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /legal/ninebeacons-privacy.md
+---
+# NineBeacons Sudoku Support & Privacy Policy
+
+Read the formatted page at https://aapp.ltd/legal/ninebeacons-privacy.html
+
+{% assign policy = site.pages | where: "url", "/legal/ninebeacons-privacy.html" | first %}{% if policy %}{{ policy.content | strip_html }}{% else %}For support or privacy questions, email iosfeedback@qq.com.{% endif %}
